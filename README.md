@@ -27,6 +27,7 @@
 | [0853-car-fleet](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1046-last-stone-weight](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@
 | [0567-permutation-in-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0846-hand-of-straights](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0846-hand-of-straights) |
+| [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Sliding Window
 |  |
@@ -57,6 +59,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
+| [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -296,6 +299,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
