@@ -182,6 +182,7 @@
 | [0200-number-of-islands](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0210-course-schedule-ii) |
+| [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0684-redundant-connection) |
@@ -238,6 +239,7 @@
 ## Math
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Geometry
 |  |
@@ -294,6 +296,7 @@
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
@@ -358,12 +361,14 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
