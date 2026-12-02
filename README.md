@@ -6,6 +6,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0200-number-of-islands](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -35,6 +36,7 @@
 | [0076-minimum-window-substring](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0219-contains-duplicate-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0355-design-twitter](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0355-design-twitter) |
@@ -73,6 +75,7 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0165-compare-version-numbers](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0165-compare-version-numbers) |
 | [0316-remove-duplicate-letters](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0394-decode-string) |
@@ -296,6 +299,7 @@
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
@@ -375,4 +379,16 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
