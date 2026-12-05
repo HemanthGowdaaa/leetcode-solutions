@@ -12,6 +12,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0221-maximal-square](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
@@ -304,6 +305,7 @@
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
+| [0221-maximal-square](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
@@ -326,6 +328,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0695-max-area-of-island](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0994-rotting-oranges) |
