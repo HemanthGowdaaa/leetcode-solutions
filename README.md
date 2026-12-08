@@ -249,10 +249,12 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Geometry
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## K-D Tree
 |  |
 | ------- |
