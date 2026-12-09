@@ -33,6 +33,7 @@
 | [0994-rotting-oranges](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1046-last-stone-weight](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1646-get-maximum-in-generated-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1646-get-maximum-in-generated-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -343,6 +344,7 @@
 | [0735-asteroid-collision](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1646-get-maximum-in-generated-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1646-get-maximum-in-generated-array) |
 ## Binary Lifting
 |  |
 | ------- |
