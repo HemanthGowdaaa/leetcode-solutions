@@ -33,6 +33,7 @@
 | [0994-rotting-oranges](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1046-last-stone-weight](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1266-minimum-time-visiting-all-points](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1646-get-maximum-in-generated-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1646-get-maximum-in-generated-array) |
 ## Hash Table
 |  |
@@ -250,11 +251,13 @@
 | ------- |
 | [0279-perfect-squares](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1266-minimum-time-visiting-all-points](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Geometry
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1266-minimum-time-visiting-all-points](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## K-D Tree
 |  |
