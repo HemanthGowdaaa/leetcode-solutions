@@ -34,6 +34,7 @@
 | [0994-rotting-oranges](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1046-last-stone-weight](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1046-last-stone-weight) |
+| [1049-last-stone-weight-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1646-get-maximum-in-generated-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1646-get-maximum-in-generated-array) |
 ## Hash Table
@@ -328,6 +329,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
+| [1049-last-stone-weight-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -394,6 +396,7 @@
 | [0322-coin-change](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -404,6 +407,7 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [1049-last-stone-weight-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 ## Trie
 |  |
 | ------- |
