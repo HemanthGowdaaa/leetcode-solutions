@@ -52,6 +52,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0763-partition-labels](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [1027-longest-arithmetic-subsequence](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -94,6 +95,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -123,6 +125,7 @@
 | [0316-remove-duplicate-letters](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0646-maximum-length-of-pair-chain](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0763-partition-labels](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0846-hand-of-straights) |
 ## Monotonic Stack
 |  |
@@ -294,6 +297,7 @@
 | [0295-find-median-from-data-stream](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0647-palindromic-substrings) |
+| [0763-partition-labels](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Queue
 |  |
