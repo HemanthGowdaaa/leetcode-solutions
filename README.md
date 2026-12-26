@@ -85,6 +85,7 @@
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0097-interleaving-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
@@ -109,6 +110,7 @@
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0143-reorder-list](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0143-reorder-list) |
 | [0316-remove-duplicate-letters](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0394-decode-string) |
@@ -327,6 +329,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0097-interleaving-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
@@ -439,4 +442,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
