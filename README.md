@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0045-jump-game-ii) |
+| [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
@@ -87,6 +88,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
@@ -185,6 +187,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
@@ -364,6 +367,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0221-maximal-square) |
 | [0695-max-area-of-island](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0695-max-area-of-island) |
@@ -407,6 +411,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 ## Knapsack Problem
