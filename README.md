@@ -90,6 +90,7 @@
 | [0076-minimum-window-substring](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0097-interleaving-string) |
+| [0131-palindrome-partitioning](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0165-compare-version-numbers](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0165-compare-version-numbers) |
@@ -336,6 +337,7 @@
 | [0045-jump-game-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0097-interleaving-string](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0097-interleaving-string) |
 | [0119-pascals-triangle-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0221-maximal-square](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0221-maximal-square) |
@@ -412,6 +414,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0140-word-break-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 ## Knapsack Problem
