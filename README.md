@@ -40,6 +40,7 @@
 | [1049-last-stone-weight-ii](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1049-last-stone-weight-ii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1646-get-maximum-in-generated-array](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1646-get-maximum-in-generated-array) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 ## Hash Table
 |  |
 | ------- |
@@ -134,6 +135,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0763-partition-labels](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/0846-hand-of-straights) |
+| [1899-merge-triplets-to-form-target-triplet](https://github.com/HemanthGowdaaa/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 ## Monotonic Stack
 |  |
 | ------- |
